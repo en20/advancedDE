@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(g++ -o programa.exe \"ABB \\(1\\).cpp\")",
+      "Read(//c/MinGW/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(where g++)",
+      "Bash(cmd.exe /c \"where g++\")",
+      "Bash(cmd.exe /c \"where cl\")",
+      "Bash(cmd.exe /c \"where gcc\")",
+      "Read(//c/msys64/ucrt64/bin/**)",
+      "Read(//c/msys64/mingw64/bin/**)",
+      "Read(//c/msys64/usr/bin/**)",
+      "Read(//c/ProgramData/mingw64/bin/**)",
+      "Bash(find /c -name \"g++.exe\" -maxdepth 4)",
+      "Read(//c/msys64/mingw32/bin/**)",
+      "Bash(ls /c/TDM-GCC*/bin/g++.exe)",
+      "Read(//c/strawberry/c/bin/**)",
+      "Bash(which g++)",
+      "Bash(cmd.exe *)",
+      "Bash(winget install *)",
+      "Bash(/c/msys64/usr/bin/pacman.exe *)",
+      "Bash(/c/msys64/ucrt64/bin/g++.exe -o programa.exe \"ABB \\(1\\).cpp\")",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(g++ -std=c++11 -o programa.exe 'ABB \\(1\\).cpp')",
+      "Bash(echo \"---EXIT: $?\")",
+      "Bash(./programa.exe entrada.txt)",
+      "Bash(./programa.exe teste2.txt)"
+    ]
+  }
+}
