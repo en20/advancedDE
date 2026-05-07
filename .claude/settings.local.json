@@ -25,7 +25,13 @@
       "Bash(g++ -std=c++11 -o programa.exe 'ABB \\(1\\).cpp')",
       "Bash(echo \"---EXIT: $?\")",
       "Bash(./programa.exe entrada.txt)",
-      "Bash(./programa.exe teste2.txt)"
+      "Bash(./programa.exe teste2.txt)",
+      "Bash(g++ -o programa.exe ABB.cpp)",
+      "Bash(where cl *)",
+      "Bash(where gcc *)",
+      "Bash(/c/msys64/ucrt64/bin/g++ -o programa.exe ABB.cpp)",
+      "Bash(/c/msys64/ucrt64/bin/g++.exe ABB.cpp -o programa.exe)",
+      "Bash(/c/msys64/ucrt64/bin/g++.exe \"C:/Users/solte/trabalhoedav/ABB.cpp\" -o \"C:/Users/solte/trabalhoedav/programa.exe\" -std=c++11)"
     ]
   }
 }
